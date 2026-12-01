@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Entre Três Mundos — RPG de Fases</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body><div id="shell"><div id="game">
+<canvas id="cv" width="960" height="540"></canvas>
+<div id="hud">
+ <div class="panel" id="stats"><b>KALEB</b><span id="lvl" style="float:right;font-size:11px">Nível 1</span>
+ <div class="line"><span>VIDA</span><span id="hpv">100/100</span></div><div class="bar"><div class="fill" id="hp" style="width:100%"></div></div>
+ <div class="line"><span>ENERGIA</span><span id="mpv">60/60</span></div><div class="bar"><div class="fill" id="mp" style="width:100%"></div></div>
+ <div class="line"><span>XP</span><span id="xpv">0/40</span></div><div class="bar"><div class="fill" id="xp" style="width:0%"></div></div>
+ </div>
+ <div class="panel" id="title"><b>ENTRE TRÊS MUNDOS</b><small>AVENTURA 2D · INFERNO</small></div>
+ <div class="panel" id="stageInfo"><b id="stageName">FASE 1/5</b><br><span id="objective">Derrote os demônios</span><br><span id="enemyCount">Inimigos: 3</span><br><span>Fragmentos: <b id="coins">0</b></span></div>
+</div>
+<div id="hint"></div><div id="toast">A/D: andar · W: pular · J: soco · K: chute · Shift: esquiva · P: painel</div>
+<div id="bottom"><span class="key">A/D · ANDAR</span><span class="key">W · PULAR</span><span class="key">J · SOCO</span><span class="key">K · CHUTE</span><span class="key" id="dodgeStatus">SHIFT · ESQUIVAS 2/2</span><span class="key">1–4 · HABILIDADES</span><span class="key" id="healStatus">F · LUCIAN +25 HP</span><span class="key">P · PAINEL</span></div>
+<div id="overlay"><div class="modal" id="modal"></div></div>
+</div></div>
+<section id="workshopScreen" aria-label="Oficina do Fred" style="display:none;width:100%;min-height:100vh;background:#120d12;padding:12px;">
+  <iframe id="workshopFrame" title="Oficina do Fred" style="display:block;width:100%;height:calc(100vh - 24px);min-height:900px;border:0;background:#120d12;" loading="eager"></iframe>
+</section>
+<script src="js/game.js" defer></script>
+</body></html>
